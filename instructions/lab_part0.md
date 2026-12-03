@@ -75,7 +75,7 @@ By the end of this lab you'll be able to:
 > ```
 
 > [!TIP]
-> **Build from source (optional).** The lab image is built on top of the upstream Catalyst image, which is published for **amd64 only** — so the Dockerfile pins `--platform=linux/amd64`. On Apple Silicon it runs fine under emulation (you may see a harmless `platform ... does not match` warning; ignore it). To build it yourself:
+> **Build from source (optional).** The lab image builds natively for both Intel (amd64) and Apple Silicon (arm64) from the vendored Catalyst v0.15.7 release binary, so it runs without emulation on either. To build it yourself:
 >
 > ```bash
 > git clone https://github.com/codepath/opencyber-catalyst-lab.git

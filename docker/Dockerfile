@@ -37,6 +37,9 @@ RUN set -eu; \
 # --- Stage 2: the lab image (mirrors upstream docker/Dockerfile, then the lab layer) ---
 FROM ubuntu:24.04
 
+# Link this image to its source repo so GHCR associates the package with it.
+LABEL org.opencontainers.image.source="https://github.com/codepath/opencyber-catalyst-lab"
+
 RUN apt-get update \
     && apt-get install -y curl python3 python3-pip python3-venv \
     && rm -rf /var/lib/apt/lists/*

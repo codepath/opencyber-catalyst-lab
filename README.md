@@ -44,4 +44,4 @@ The code in this repo (Dockerfile, Makefile, scripts, configuration) is licensed
 
 You are free to use, adapt, and run this lab in your own courses, including commercially, as long as you credit CodePath and indicate what you changed.
 
-This lab installs and runs third-party software that carries its own licenses. Those licenses govern that software.
+This lab vendors and runs **Catalyst v0.15.7** ([SecurityBrewery/catalyst](https://github.com/SecurityBrewery/catalyst/tree/v0.15.7)), which is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. The Catalyst binaries are redistributed unmodified; see [`docker/vendor/NOTICE.md`](./docker/vendor/NOTICE.md) and [`docker/vendor/LICENSE-catalyst`](./docker/vendor/LICENSE-catalyst). Any other third-party software the lab installs carries its own license, which governs that software.
