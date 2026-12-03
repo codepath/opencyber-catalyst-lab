@@ -24,6 +24,6 @@ ghcr:
 	docker run --rm -it -p $(HOST_PORT):8080 -v catalyst-lab-data:/usr/local/bin/catalyst_data ghcr.io/codepath/$(IMAGE_NAME):latest
 
 # Build and push to GitHub Container Registry (requires docker login ghcr.io).
-# Catalyst's upstream base image is amd64-only.
+# Multi-arch: the Catalyst binary is vendored for both amd64 and arm64 (docker/vendor/).
 push:
-	docker buildx build --platform linux/amd64 -t ghcr.io/codepath/$(IMAGE_NAME):latest -f docker/Dockerfile --push .
+	docker buildx build --platform linux/amd64,linux/arm64 -t ghcr.io/codepath/$(IMAGE_NAME):latest -f docker/Dockerfile --push .
