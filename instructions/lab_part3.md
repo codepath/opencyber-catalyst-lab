@@ -152,7 +152,7 @@ This is judgment work, so there's no answer key — but you can hold each piece 
 
 Four yeses means you've met the bar.
 
-**Also do (hands-on — confirms your Catalyst work, not part of the written analysis):** take a screenshot of your completed case showing the incident **Name (`IR-2023-002`)** and at least one indicator you documented (a Comment or a Task). An image can't carry your reasoning, which is why the written analysis has to stand on its own.
+**Also do (hands-on — confirms your Catalyst work, not part of the written analysis):** from your completed case, submit the incident **Name (`IR-2023-002`)** and at least one indicator you documented (a Comment or a Task), in the form your assignment asks for. These only confirm your hands-on work, so the written analysis has to stand on its own.
 
 ### Tips for Success
 
