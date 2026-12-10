@@ -98,7 +98,7 @@ Part 3 asks you to do three short written analyses on a *new* incident, unaided.
 - [ ] **Detection gap.** A defender's job is to name *which control's absence* let the attack land. First, the map — most attacks move through a chain, and a different control can break it at each step:
 
   > **The defender's toolkit — where controls sit in an attack:**
-  > - **Delivery** (a lure or probe reaches you — a phishing email, a social link, a login service exposed to the internet): *email/URL filtering*, *user-awareness training*.
+  > - **Delivery** (a lure or probe reaches you — a phishing email, a social link, a login service exposed to the internet): *email/URL filtering*, *simulated phishing that trains staff to spot and report lures*.
   > - **Access** (the attacker gets in, or the victim connects out): *MFA* and *account-lockout* (stop credential attacks like this one); *DNS/web filtering* (block connections to known-bad domains).
   > - **Payload delivery** (a file is fetched): *web-proxy / download scanning*, *EDR* (Endpoint Detection & Response — software that watches endpoints for malicious behavior).
   > - **Execution** (code actually runs): *EDR*, *application allowlisting* (only approved programs may run).
